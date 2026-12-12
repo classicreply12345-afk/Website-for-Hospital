@@ -1,0 +1,1 @@
+> A modern and responsive Hospital Website built with HTML, CSS, and JavaScript. This project allows patients to book appointments, view doctor profiles, and manage their health records efficiently. The website is designed with a clean and user-friendly interface, focusing on ease of use and accessibility.
